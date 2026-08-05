@@ -27,7 +27,7 @@ intents = discord.Intents.default()
 intents.message_content = True
 bot = commands.Bot(command_prefix="!", intents=intents)
 
-ALLOWED_ROLE_IDS = [123456789012345678, 234567890123456789, 345678901234567890, 456789012345678901]
+ALLOWED_ROLE_IDS = [1534510908057976952, 234567890123456789, 345678901234567890, 456789012345678901]
 
 PRODUCTS = [
     'Br-mods', 'Panel-Desus', 'Ninja-Hex', 'Ruizen-Bypass', 'Bypass-Uid',
